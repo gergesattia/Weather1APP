@@ -1,0 +1,179 @@
+/* ========== تنسيقات عامة ========== */
+body {
+    font-family: 'Tajawal', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background: linear-gradient(to bottom, #6dd5fa, #ffffff);
+    min-height: 100vh;
+}
+
+/* صندوق رئيسي */
+.container {
+    margin-top: 60px;
+    padding: 30px;
+}
+
+/* أزرار عامة */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #217dbb;
+}
+
+/* روابط */
+a {
+    text-decoration: none;
+    color: #3498db;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #217dbb;
+}
+
+/* ========== صفحة تسجيل الدخول ========== */
+.login-body {
+    background: linear-gradient(to bottom, #6dd5fa, #ffffff);
+}
+
+.login-box {
+    background: #ffffffdd;
+    width: 320px;
+    margin: 120px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.login-box h1 {
+    margin-bottom: 20px;
+    color: #d35400;
+}
+
+.login-box input {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 10px auto;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* ========== صفحة الطقس ========== */
+.weather-body {
+    background: linear-gradient(to bottom, #6dd5fa, #ffffff);
+}
+
+.nav {
+    background: #2980b9;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav a {
+    color: white;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    color: #f1c40f;
+}
+
+/* صندوق اختيار المحافظة */
+.form-box {
+    margin: 20px auto;
+    padding: 20px;
+    background: #ffffffcc;
+    border-radius: 12px;
+    display: block;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    text-align: center;
+}
+
+/* العناصر جوه الصندوق تبقى تحت بعض */
+.form-box label,
+.form-box select,
+.form-box button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+}
+
+/* القائمة المنسدلة بدون سهم */
+.form-box select {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    transition: 0.3s;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* عند المرور */
+.form-box select:hover {
+    background: #2980b9;
+}
+
+/* عند الضغط */
+.form-box select:focus {
+    outline: none;
+    background: #1f6691;
+}
+
+/* نشيل أي سهم */
+.form-box::after {
+    content: none !important;
+}
+
+/* زرار عرض الطقس */
+.form-box button {
+    background: #2980b9;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-box button:hover {
+    background: #1f6691;
+}
+
+/* بطاقة الطقس */
+.weather-card {
+    margin-top: 20px;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 15px;
+    display: inline-block;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    min-width: 250px;
+}
+
+.weather-card h2 {
+    color: #2980b9;
+    margin-bottom: 15px;
+}

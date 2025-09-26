@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>الطقس</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="weather-body">
+
+    <!-- شريط التنقل -->
+    <div class="nav">
+        <span>{{ session['user'] }}</span>
+        <a href="{{ url_for('logout') }}">logout</a>
+    </div>
+
+    <div class="container">
+        <h1>🌤️Weather App</h1>
+
+        <!-- نموذج اختيار المحافظة -->
+        <form method="POST" class="form-box">
+            <label for="city">Select City:</label>
+            <select name="city" id="city">
+                <option value="Cairo">القاهرة</option>
+                <option value="Alexandria">الإسكندرية</option>
+                <option value="Giza">الجيزة</option>
+                <option value="Aswan">أسوان</option>
+                <option value="Luxor">الأقصر</option>
+                <option value="Asyut">أسيوط</option>
+                <option value="Beni Suef">بني سويف</option>
+                <option value="Dakahlia">الدقهلية</option>
+                <option value="Damietta">دمياط</option>
+                <option value="Faiyum">الفيوم</option>
+                <option value="Gharbia">الغربية</option>
+                <option value="Ismailia">الإسماعيلية</option>
+                <option value="Kafr El Sheikh">كفر الشيخ</option>
+                <option value="Matrouh">مطروح</option>
+                <option value="Minya">المنيا</option>
+                <option value="Monufia">المنوفية</option>
+                <option value="New Valley">الوادي الجديد</option>
+                <option value="North Sinai">شمال سيناء</option>
+                <option value="Port Said">بورسعيد</option>
+                <option value="Qalyubia">القليوبية</option>
+                <option value="Qena">قنا</option>
+                <option value="Red Sea">البحر الأحمر</option>
+                <option value="Sharqia">الشرقية</option>
+                <option value="Sohag">سوهاج</option>
+                <option value="South Sinai">جنوب سيناء</option>
+                <option value="Suez">السويس</option>
+            </select>
+            <button type="submit">Show Weather</button>
+        </form>
+
+        <!-- كارت عرض البيانات -->
+        {% if weather %}
+        <div class="weather-card">
+            <h2>🌍 {{ weather.name }}</h2>
+            <p>🌡️ <strong>Temperature:</strong> {{ weather.main.temp }}°C</p>
+            <p>💧 <strong>Humidity:</strong>%{{ weather.main.humidity }}</p>
+            <p><strong>Description:</strong> {{ weather.weather[0].description }}</p>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>
